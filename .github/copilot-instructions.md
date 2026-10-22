@@ -1,3 +1,5 @@
+Before new or resumed UNIIMENTE work in this fork, read `AGENTS.md` and its pinned collaboration guide. Refresh the founder Discussion, work board, current heads and overlapping claims. Preserve existing local and nested instructions. Coordination grants no runtime or external-effect authority.
+
 Read `AGENTS.md` before using this fork for UNIIMENTE. Treat tutorials as mechanism anatomy, not a build-everything roadmap. **Preserve the target effect, extract causal primitives, prefer using/adapting mature real implementations, and build only the residual UNIIMENTE-specific capability.**
 
 ## Full-machine execution correction (2026-10-01)
